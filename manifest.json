@@ -1,0 +1,18 @@
+{
+  "name": "Mis Gastos — Control Personal",
+  "short_name": "Mis Gastos",
+  "description": "App personal de control de gastos 100% local y sin servidor.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F7F6F2",
+  "theme_color": "#1F6E58",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
