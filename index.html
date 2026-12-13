@@ -1363,6 +1363,282 @@
         grid-template-columns: 1fr 1fr;
       }
     }
+
+    /* Exchange Rates Bar (BCV & USDT Binance) */
+    .rates-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .rates-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .rates-items {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+
+    .rate-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      text-align: left;
+      transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .rate-pill:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-hover);
+    }
+
+    .rate-pill.active-ref {
+      background: var(--surface);
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px var(--accent-soft);
+    }
+
+    .rate-pill-meta {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .rate-pill-label {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .rate-active-badge {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+    }
+
+    .rate-pill-value {
+      font-size: 14.5px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .rate-pill-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .brecha-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: var(--warn-soft);
+      color: var(--warn);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .rates-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .rates-status-time {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+
+    .mini-btn {
+      height: 31px;
+      padding: 0 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .mini-btn:hover {
+      background: var(--surface-subtle);
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .mini-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .spinning {
+      animation: spin 0.8s linear infinite;
+    }
+
+    .converter-panel {
+      display: none;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .converter-panel.open {
+      display: flex;
+    }
+
+    .conv-input-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex: 0 1 230px;
+    }
+
+    .conv-input-group .input {
+      height: 34px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .conv-results {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      flex: 1 1 260px;
+      font-size: 13px;
+    }
+
+    .conv-result-box {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+    }
+
+    .conv-result-label {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .conv-result-val {
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .kpi-equiv {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Entry currency switcher inside Quick-Add Amount */
+    .entry-mode-pills {
+      display: inline-flex;
+      background: var(--surface-subtle);
+      border-radius: 7px;
+      padding: 2px;
+      gap: 2px;
+    }
+
+    .entry-mode-btn {
+      border: none;
+      background: transparent;
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: background 0.12s ease, color 0.12s ease;
+    }
+
+    .entry-mode-btn.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .conversion-preview {
+      display: none;
+      margin-top: 5px;
+      font-size: 12px;
+      color: var(--accent-text);
+      font-weight: 600;
+    }
+
+    .conversion-preview.visible {
+      display: block;
+    }
+
+    .tx-rate-tag {
+      font-size: 11px;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 720px) {
+      .kpi-val-wrap {
+        text-align: right;
+      }
+      .rates-card {
+        padding: 10px 12px;
+      }
+      .rate-pill {
+        flex: 1 1 calc(50% - 6px);
+      }
+      .rates-controls {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .rates-status-time {
+        display: none;
+      }
+    }
   </style>
 </head>
 <body>
@@ -1406,6 +1682,70 @@
   </header>
 
   <main class="container">
+    <!-- Exchange Rate Reference Bar (BCV & USDT Binance) -->
+    <section class="rates-card" aria-label="Tasas de referencia del dólar">
+      <div class="rates-top">
+        <div class="rates-items">
+          <button type="button" id="rate-bcv-tile" class="rate-pill active-ref" title="Usar Tasa BCV como referencia principal en resúmenes">
+            <div class="rate-pill-meta">
+              <span class="rate-pill-label">
+                Dólar BCV
+                <span id="rate-bcv-active-tag" class="rate-active-badge">Ref.</span>
+              </span>
+              <span id="rate-bcv-val" class="rate-pill-value tabular">Cargando...</span>
+              <span id="rate-bcv-sub" class="rate-pill-sub">Oficial BCV</span>
+            </div>
+          </button>
+
+          <button type="button" id="rate-usdt-tile" class="rate-pill" title="Usar USDT Binance como referencia principal en resúmenes">
+            <div class="rate-pill-meta">
+              <span class="rate-pill-label">
+                USDT Binance
+                <span id="rate-usdt-active-tag" class="rate-active-badge" style="display:none;">Ref.</span>
+              </span>
+              <span id="rate-usdt-val" class="rate-pill-value tabular">Cargando...</span>
+              <span id="rate-usdt-sub" class="rate-pill-sub">Binance P2P</span>
+            </div>
+          </button>
+
+          <span id="rate-brecha-pill" class="brecha-pill tabular" style="display:none;" title="Diferencia porcentual entre USDT Binance y Dólar BCV">Brecha 0%</span>
+        </div>
+
+        <div class="rates-controls">
+          <span id="rates-updated-label" class="rates-status-time"></span>
+          <button type="button" id="toggle-converter-btn" class="mini-btn" aria-expanded="false" aria-controls="converter-panel">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10h14l-4-4"/><path d="M17 14H3l4 4"/></svg>
+            Conversor
+          </button>
+          <button type="button" id="refresh-rates-btn" class="mini-btn" title="Actualizar tasas en vivo (BCV y Binance P2P)">
+            <svg id="refresh-rates-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+            Actualizar
+          </button>
+          <button type="button" id="edit-rates-btn" class="mini-btn" title="Ajustar tasas manualmente">Editar</button>
+        </div>
+      </div>
+
+      <!-- Inline Quick Converter -->
+      <div id="converter-panel" class="converter-panel">
+        <div class="conv-input-group">
+          <button type="button" id="conv-dir-btn" class="mini-btn" title="Invertir dirección de conversión" style="white-space:nowrap;">$ → Bs.</button>
+          <input id="conv-amount-input" class="input tabular" type="text" inputmode="decimal" placeholder="Ej. 20" aria-label="Monto a convertir">
+        </div>
+        <div class="conv-results tabular">
+          <div class="conv-result-box">
+            <span class="conv-result-label">BCV:</span>
+            <span id="conv-bcv-out" class="conv-result-val">—</span>
+          </div>
+          <div class="conv-result-box">
+            <span class="conv-result-label">USDT Binance:</span>
+            <span id="conv-usdt-out" class="conv-result-val">—</span>
+          </div>
+          <button type="button" id="conv-use-bcv-btn" class="mini-btn" title="Pasar resultado BCV al formulario de gasto">Usar BCV</button>
+          <button type="button" id="conv-use-usdt-btn" class="mini-btn" title="Pasar resultado USDT al formulario de gasto">Usar USDT</button>
+        </div>
+      </div>
+    </section>
+
     <!-- KPI Summary -->
     <section class="kpi-grid" aria-label="Resumen del mes">
       <div class="kpi-card">
@@ -1416,7 +1756,10 @@
           </div>
           <div id="kpi-expense-meta" class="kpi-meta">0 movimientos</div>
         </div>
-        <div id="kpi-expense-val" class="kpi-value is-expense tabular">$0.00</div>
+        <div class="kpi-val-wrap">
+          <div id="kpi-expense-val" class="kpi-value is-expense tabular">$0.00</div>
+          <div id="kpi-expense-equiv" class="kpi-equiv tabular"></div>
+        </div>
       </div>
 
       <div class="kpi-card">
@@ -1427,7 +1770,10 @@
           </div>
           <div id="kpi-income-meta" class="kpi-meta">0 movimientos</div>
         </div>
-        <div id="kpi-income-val" class="kpi-value is-income tabular">$0.00</div>
+        <div class="kpi-val-wrap">
+          <div id="kpi-income-val" class="kpi-value is-income tabular">$0.00</div>
+          <div id="kpi-income-equiv" class="kpi-equiv tabular"></div>
+        </div>
       </div>
 
       <div class="kpi-card">
@@ -1438,7 +1784,10 @@
           </div>
           <div id="kpi-balance-meta" class="kpi-meta">Ingresos menos gastos</div>
         </div>
-        <div id="kpi-balance-val" class="kpi-value tabular">$0.00</div>
+        <div class="kpi-val-wrap">
+          <div id="kpi-balance-val" class="kpi-value tabular">$0.00</div>
+          <div id="kpi-balance-equiv" class="kpi-equiv tabular"></div>
+        </div>
       </div>
     </section>
 
@@ -1481,13 +1830,19 @@
             </div>
 
             <div class="field">
-              <label for="amount-input" class="field-label">
-                <span>Monto</span>
-              </label>
+              <div class="field-label">
+                <label for="amount-input">Monto</label>
+                <div id="entry-mode-pills" class="entry-mode-pills" role="group" aria-label="Moneda de entrada">
+                  <button type="button" class="entry-mode-btn active" data-entry-mode="primary">$</button>
+                  <button type="button" class="entry-mode-btn" data-entry-mode="bcv">Bs · BCV</button>
+                  <button type="button" class="entry-mode-btn" data-entry-mode="usdt">Bs · USDT</button>
+                </div>
+              </div>
               <div id="amount-wrap" class="amount-wrap is-expense">
                 <span id="currency-prefix" class="currency-prefix">$</span>
                 <input id="amount-input" class="amount-input tabular" type="text" inputmode="decimal" placeholder="0.00" autocomplete="off" required>
               </div>
+              <div id="conversion-preview" class="conversion-preview tabular"></div>
               <div class="quick-chips" aria-label="Sumar monto rápido">
                 <button type="button" class="quick-chip" data-add="5">+5</button>
                 <button type="button" class="quick-chip" data-add="10">+10</button>
@@ -1523,6 +1878,7 @@
                   <option value="Pago Móvil">Pago Móvil</option>
                   <option value="Transferencia">Transferencia</option>
                   <option value="Zelle">Zelle</option>
+                  <option value="Binance Pay">Binance Pay</option>
                   <option value="Otro">Otro</option>
                 </select>
               </div>
@@ -1616,7 +1972,7 @@
 
     <footer class="footer-note">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-      <span>Privacidad total: tus datos viven únicamente en este navegador, sin servidores externos.</span>
+      <span>Privacidad total: tus gastos viven solo en este navegador. Solo se consultan tasas públicas (BCV y Binance P2P) cuando hay conexión.</span>
     </footer>
   </main>
 
@@ -1652,6 +2008,25 @@
         </div>
         <div style="margin-top:10px;">
           <button type="button" id="save-prefs-btn" class="secondary-btn">Guardar moneda y presupuesto</button>
+        </div>
+      </div>
+
+      <div class="modal-section">
+        <h3 class="modal-section-title">Tasas de referencia (BCV y USDT Binance)</h3>
+        <p id="settings-rates-info" class="modal-help">Se actualizan automáticamente desde fuentes públicas. Si estás sin conexión o quieres fijar un valor propio, puedes editarlas aquí.</p>
+        <div class="input-row">
+          <div class="field" style="margin-bottom:0;">
+            <label for="manual-bcv-input" class="field-label">Tasa BCV (Bs. / $)</label>
+            <input id="manual-bcv-input" class="input tabular" type="text" inputmode="decimal" placeholder="Ej. 939.32">
+          </div>
+          <div class="field" style="margin-bottom:0;">
+            <label for="manual-usdt-input" class="field-label">USDT Binance (Bs. / USDT)</label>
+            <input id="manual-usdt-input" class="input tabular" type="text" inputmode="decimal" placeholder="Ej. 1099.89">
+          </div>
+        </div>
+        <div class="btn-row" style="margin-top:10px;">
+          <button type="button" id="save-manual-rates-btn" class="secondary-btn">Guardar tasas manuales</button>
+          <button type="button" id="sync-live-rates-btn" class="secondary-btn">Sincronizar en vivo</button>
         </div>
       </div>
 
@@ -1736,6 +2111,21 @@
 
       const DAY_NAMES = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
 
+      const DEFAULT_RATES = {
+        bcv: 0,
+        bcvEur: 0,
+        bcvDate: '',
+        bcvSource: 'BCV oficial',
+        usdt: 0,
+        usdtBuy: 0,
+        usdtSell: 0,
+        usdtDate: '',
+        usdtSource: 'Binance P2P',
+        activeRef: 'bcv', // 'bcv' | 'usdt'
+        manual: false,
+        lastFetchedAt: 0
+      };
+
       // App State
       let state = loadState();
       const today = new Date();
@@ -1743,6 +2133,9 @@
       let viewMonth = today.getMonth(); // 0-11
       let activeFormType = 'expense';
       let selectedCategoryId = 'alimentacion';
+      let entryMode = 'primary'; // 'primary' | 'bcv' | 'usdt'
+      let convDirection = 'usd-to-bs'; // 'usd-to-bs' | 'bs-to-usd'
+      let isFetchingRates = false;
       let editingTxId = null;
       let activeAnalyticsTab = 'categories';
       let lastDeletedTx = null;
@@ -1762,12 +2155,37 @@
         closeSettingsBtn: $('close-settings-btn'),
         settingsModal: $('settings-modal'),
 
+        rateBcvTile: $('rate-bcv-tile'),
+        rateBcvActiveTag: $('rate-bcv-active-tag'),
+        rateBcvVal: $('rate-bcv-val'),
+        rateBcvSub: $('rate-bcv-sub'),
+        rateUsdtTile: $('rate-usdt-tile'),
+        rateUsdtActiveTag: $('rate-usdt-active-tag'),
+        rateUsdtVal: $('rate-usdt-val'),
+        rateUsdtSub: $('rate-usdt-sub'),
+        rateBrechaPill: $('rate-brecha-pill'),
+        ratesUpdatedLabel: $('rates-updated-label'),
+        toggleConverterBtn: $('toggle-converter-btn'),
+        refreshRatesBtn: $('refresh-rates-btn'),
+        refreshRatesIcon: $('refresh-rates-icon'),
+        editRatesBtn: $('edit-rates-btn'),
+        converterPanel: $('converter-panel'),
+        convDirBtn: $('conv-dir-btn'),
+        convAmountInput: $('conv-amount-input'),
+        convBcvOut: $('conv-bcv-out'),
+        convUsdtOut: $('conv-usdt-out'),
+        convUseBcvBtn: $('conv-use-bcv-btn'),
+        convUseUsdtBtn: $('conv-use-usdt-btn'),
+
         kpiExpenseVal: $('kpi-expense-val'),
         kpiExpenseMeta: $('kpi-expense-meta'),
+        kpiExpenseEquiv: $('kpi-expense-equiv'),
         kpiIncomeVal: $('kpi-income-val'),
         kpiIncomeMeta: $('kpi-income-meta'),
+        kpiIncomeEquiv: $('kpi-income-equiv'),
         kpiBalanceVal: $('kpi-balance-val'),
         kpiBalanceMeta: $('kpi-balance-meta'),
+        kpiBalanceEquiv: $('kpi-balance-equiv'),
 
         budgetStatusText: $('budget-status-text'),
         budgetPctPill: $('budget-pct-pill'),
@@ -1781,9 +2199,11 @@
         txForm: $('tx-form'),
         typeExpenseBtn: $('type-expense-btn'),
         typeIncomeBtn: $('type-income-btn'),
+        entryModePills: $('entry-mode-pills'),
         amountWrap: $('amount-wrap'),
         currencyPrefix: $('currency-prefix'),
         amountInput: $('amount-input'),
+        conversionPreview: $('conversion-preview'),
         conceptInput: $('concept-input'),
         categoryGrid: $('category-grid'),
         quickAddCatBtn: $('quick-add-cat-btn'),
@@ -1819,6 +2239,11 @@
         currencySelect: $('currency-select'),
         budgetInput: $('budget-input'),
         savePrefsBtn: $('save-prefs-btn'),
+        settingsRatesInfo: $('settings-rates-info'),
+        manualBcvInput: $('manual-bcv-input'),
+        manualUsdtInput: $('manual-usdt-input'),
+        saveManualRatesBtn: $('save-manual-rates-btn'),
+        syncLiveRatesBtn: $('sync-live-rates-btn'),
         newCatName: $('new-cat-name'),
         newCatType: $('new-cat-type'),
         newCatColor: $('new-cat-color'),
@@ -1843,7 +2268,8 @@
           customCategories: [],
           currency: '$',
           monthlyBudget: 0,
-          theme: 'auto'
+          theme: 'auto',
+          rates: { ...DEFAULT_RATES }
         };
         try {
           const raw = localStorage.getItem(STORAGE_KEY);
@@ -1854,7 +2280,8 @@
             customCategories: Array.isArray(parsed.customCategories) ? parsed.customCategories : [],
             currency: typeof parsed.currency === 'string' && parsed.currency.trim() ? parsed.currency : '$',
             monthlyBudget: Number(parsed.monthlyBudget) > 0 ? Number(parsed.monthlyBudget) : 0,
-            theme: parsed.theme === 'dark' || parsed.theme === 'light' ? parsed.theme : 'auto'
+            theme: parsed.theme === 'dark' || parsed.theme === 'light' ? parsed.theme : 'auto',
+            rates: { ...DEFAULT_RATES, ...(parsed.rates && typeof parsed.rates === 'object' ? parsed.rates : {}) }
           };
         } catch (err) {
           return fallback;
@@ -2032,12 +2459,381 @@
         }).join('');
       }
 
+      // Exchange Rates (BCV & USDT Binance)
+      function formatVes(amount) {
+        const abs = Math.abs(amount || 0);
+        const formatted = abs.toLocaleString('es-VE', {
+          minimumFractionDigits: 2,
+          maximumFractionDigits: 2
+        });
+        return `${amount < 0 ? '-' : ''}Bs. ${formatted}`;
+      }
+
+      function formatUsd(amount) {
+        const abs = Math.abs(amount || 0);
+        const formatted = abs.toLocaleString('es-VE', {
+          minimumFractionDigits: 2,
+          maximumFractionDigits: 2
+        });
+        return `${amount < 0 ? '-' : ''}$${formatted}`;
+      }
+
+      function formatRateNum(val) {
+        if (!val || !Number.isFinite(val)) return '—';
+        return 'Bs. ' + val.toLocaleString('es-VE', {
+          minimumFractionDigits: 2,
+          maximumFractionDigits: 2
+        });
+      }
+
+      function getActiveRateInfo() {
+        const r = state.rates || DEFAULT_RATES;
+        if (r.activeRef === 'usdt' && r.usdt > 0) {
+          return { key: 'usdt', label: 'USDT', value: r.usdt };
+        }
+        if (r.bcv > 0) {
+          return { key: 'bcv', label: 'BCV', value: r.bcv };
+        }
+        if (r.usdt > 0) {
+          return { key: 'usdt', label: 'USDT', value: r.usdt };
+        }
+        return null;
+      }
+
+      function formatEquivalent(mainAmount) {
+        const ref = getActiveRateInfo();
+        if (!ref || !ref.value || !Number.isFinite(mainAmount)) return '';
+        if (state.currency === '$') {
+          return `≈ ${formatVes(mainAmount * ref.value)} (${ref.label})`;
+        }
+        if (state.currency === 'Bs.') {
+          return `≈ ${formatUsd(mainAmount / ref.value)} (${ref.label})`;
+        }
+        return '';
+      }
+
+      async function fetchJsonWithTimeout(url, timeoutMs = 6500) {
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+        try {
+          const res = await fetch(url, { signal: ctrl.signal, cache: 'no-store' });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return await res.json();
+        } finally {
+          clearTimeout(timer);
+        }
+      }
+
+      async function fetchBcvRate() {
+        // Primary: DolarVZLA static CDN JSON (CORS open, no API key, USD & EUR)
+        try {
+          const data = await fetchJsonWithTimeout('https://rates.dolarvzla.com/bcv/current.json');
+          const usd = Number(data && data.current && data.current.usd);
+          if (usd > 0) {
+            return {
+              bcv: Math.round(usd * 100) / 100,
+              bcvEur: Number(data.current.eur) > 0 ? Math.round(Number(data.current.eur) * 100) / 100 : 0,
+              bcvDate: data.current.date || '',
+              bcvSource: 'BCV oficial'
+            };
+          }
+        } catch (err) {
+          // fall through to backup
+        }
+        // Fallback: DolarApi Venezuela Oficial
+        const data2 = await fetchJsonWithTimeout('https://ve.dolarapi.com/v1/dolares/oficial');
+        const avg = Number(data2 && data2.promedio);
+        if (avg > 0) {
+          return {
+            bcv: Math.round(avg * 100) / 100,
+            bcvEur: 0,
+            bcvDate: data2.fechaActualizacion || '',
+            bcvSource: 'BCV · DolarApi'
+          };
+        }
+        throw new Error('BCV no disponible');
+      }
+
+      async function fetchUsdtBinanceRate() {
+        // Primary: CriptoYa Binance P2P USDT/VES orderbook (CORS open, no API key)
+        try {
+          const data = await fetchJsonWithTimeout('https://criptoya.com/api/binancep2p/USDT/VES/100');
+          const ask = Number(data && (data.totalAsk || data.ask));
+          const bid = Number(data && (data.totalBid || data.bid));
+          const mid = (ask > 0 && bid > 0) ? (ask + bid) / 2 : (ask || bid);
+          if (mid > 0) {
+            return {
+              usdt: Math.round(mid * 100) / 100,
+              usdtBuy: ask > 0 ? Math.round(ask * 100) / 100 : 0,
+              usdtSell: bid > 0 ? Math.round(bid * 100) / 100 : 0,
+              usdtDate: data.time ? new Date(data.time * 1000).toISOString() : new Date().toISOString(),
+              usdtSource: 'Binance P2P'
+            };
+          }
+        } catch (err) {
+          // fall through to backup
+        }
+        // Fallback: DolarApi Paralelo (Yadio P2P)
+        const data2 = await fetchJsonWithTimeout('https://ve.dolarapi.com/v1/dolares/paralelo');
+        const avg = Number(data2 && data2.promedio);
+        if (avg > 0) {
+          return {
+            usdt: Math.round(avg * 100) / 100,
+            usdtBuy: 0,
+            usdtSell: 0,
+            usdtDate: data2.fechaActualizacion || '',
+            usdtSource: 'Ref. P2P · DolarApi'
+          };
+        }
+        throw new Error('USDT Binance no disponible');
+      }
+
+      async function fetchLiveRates(showFeedback = false) {
+        if (isFetchingRates) return;
+        isFetchingRates = true;
+        els.refreshRatesIcon.classList.add('spinning');
+        els.refreshRatesBtn.disabled = true;
+
+        try {
+          const [bcvRes, usdtRes] = await Promise.allSettled([
+            fetchBcvRate(),
+            fetchUsdtBinanceRate()
+          ]);
+
+          let updatedAny = false;
+          if (bcvRes.status === 'fulfilled') {
+            Object.assign(state.rates, bcvRes.value);
+            updatedAny = true;
+          }
+          if (usdtRes.status === 'fulfilled') {
+            Object.assign(state.rates, usdtRes.value);
+            updatedAny = true;
+          }
+
+          if (updatedAny) {
+            state.rates.manual = false;
+            state.rates.lastFetchedAt = Date.now();
+            saveState();
+            renderAll();
+            if (showFeedback) {
+              if (bcvRes.status === 'fulfilled' && usdtRes.status === 'fulfilled') {
+                showToast('Tasas BCV y USDT Binance actualizadas');
+              } else if (bcvRes.status === 'fulfilled') {
+                showToast('Tasa BCV actualizada (Binance P2P no respondió)');
+              } else {
+                showToast('Tasa USDT actualizada (BCV no respondió)');
+              }
+            }
+          } else {
+            renderRatesBar();
+            if (showFeedback) {
+              showToast('Sin conexión a las tasas. Puedes editarlas manualmente.');
+            }
+          }
+        } finally {
+          isFetchingRates = false;
+          els.refreshRatesIcon.classList.remove('spinning');
+          els.refreshRatesBtn.disabled = false;
+        }
+      }
+
+      function renderRatesBar() {
+        const r = state.rates || DEFAULT_RATES;
+        const isBcvActive = r.activeRef !== 'usdt';
+
+        els.rateBcvTile.classList.toggle('active-ref', isBcvActive);
+        els.rateUsdtTile.classList.toggle('active-ref', !isBcvActive);
+        els.rateBcvActiveTag.style.display = isBcvActive ? 'inline-block' : 'none';
+        els.rateUsdtActiveTag.style.display = !isBcvActive ? 'inline-block' : 'none';
+
+        els.rateBcvVal.textContent = r.bcv > 0 ? formatRateNum(r.bcv) : (isFetchingRates ? 'Cargando...' : 'Sin tasa');
+        els.rateBcvSub.textContent = r.manual
+          ? 'Manual'
+          : (r.bcvEur > 0 ? `${r.bcvSource} · EUR ${r.bcvEur.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}` : r.bcvSource);
+
+        els.rateUsdtVal.textContent = r.usdt > 0 ? formatRateNum(r.usdt) : (isFetchingRates ? 'Cargando...' : 'Sin tasa');
+        if (r.manual) {
+          els.rateUsdtSub.textContent = 'Manual';
+        } else if (r.usdtBuy > 0 && r.usdtSell > 0) {
+          els.rateUsdtSub.textContent = `C ${r.usdtBuy.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} · V ${r.usdtSell.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+        } else {
+          els.rateUsdtSub.textContent = r.usdtSource || 'Binance P2P';
+        }
+
+        if (r.bcv > 0 && r.usdt > 0) {
+          const brecha = ((r.usdt - r.bcv) / r.bcv) * 100;
+          const sign = brecha > 0 ? '+' : '';
+          els.rateBrechaPill.textContent = `Brecha ${sign}${brecha.toFixed(1)}%`;
+          els.rateBrechaPill.style.display = 'inline-flex';
+        } else {
+          els.rateBrechaPill.style.display = 'none';
+        }
+
+        if (r.manual) {
+          els.ratesUpdatedLabel.textContent = 'Tasas manuales';
+        } else if (r.lastFetchedAt > 0) {
+          const t = new Date(r.lastFetchedAt);
+          const hh = String(t.getHours()).padStart(2, '0');
+          const mm = String(t.getMinutes()).padStart(2, '0');
+          els.ratesUpdatedLabel.textContent = `Act. ${hh}:${mm}`;
+        } else {
+          els.ratesUpdatedLabel.textContent = '';
+        }
+
+        els.manualBcvInput.value = r.bcv > 0 ? String(r.bcv) : '';
+        els.manualUsdtInput.value = r.usdt > 0 ? String(r.usdt) : '';
+        renderConverter();
+      }
+
+      function renderConverter() {
+        const r = state.rates || DEFAULT_RATES;
+        els.convDirBtn.textContent = convDirection === 'usd-to-bs' ? '$ → Bs.' : 'Bs. → $';
+        els.convAmountInput.placeholder = convDirection === 'usd-to-bs' ? 'Ej. 20' : 'Ej. 5000';
+
+        const val = parseAmount(els.convAmountInput.value);
+        if (!val || val <= 0) {
+          els.convBcvOut.textContent = '—';
+          els.convUsdtOut.textContent = '—';
+          return;
+        }
+
+        if (convDirection === 'usd-to-bs') {
+          els.convBcvOut.textContent = r.bcv > 0 ? formatVes(val * r.bcv) : 'Sin tasa';
+          els.convUsdtOut.textContent = r.usdt > 0 ? formatVes(val * r.usdt) : 'Sin tasa';
+        } else {
+          els.convBcvOut.textContent = r.bcv > 0 ? formatUsd(val / r.bcv) : 'Sin tasa';
+          els.convUsdtOut.textContent = r.usdt > 0 ? formatUsd(val / r.usdt) : 'Sin tasa';
+        }
+      }
+
+      function useConverterInForm(rateKey) {
+        const r = state.rates || DEFAULT_RATES;
+        const rate = rateKey === 'usdt' ? r.usdt : r.bcv;
+        const val = parseAmount(els.convAmountInput.value);
+        if (!val || val <= 0 || !rate || rate <= 0) {
+          els.convAmountInput.focus();
+          return;
+        }
+
+        // Put converted value into the form in the main currency
+        let targetVal = val;
+        if (state.currency === '$') {
+          targetVal = convDirection === 'bs-to-usd' ? (val / rate) : val;
+        } else if (state.currency === 'Bs.') {
+          targetVal = convDirection === 'usd-to-bs' ? (val * rate) : val;
+        }
+        entryMode = 'primary';
+        renderEntryModeControls();
+        els.amountInput.value = (Math.round(targetVal * 100) / 100).toFixed(2).replace(/\.00$/, '');
+        updateConversionPreview();
+        els.conceptInput.focus();
+        showToast(`Monto cargado desde conversor (${rateKey === 'usdt' ? 'USDT' : 'BCV'})`);
+      }
+
+      function renderEntryModeControls() {
+        const supportsDual = state.currency === '$' || state.currency === 'Bs.';
+        els.entryModePills.style.display = supportsDual ? 'inline-flex' : 'none';
+        if (!supportsDual) {
+          entryMode = 'primary';
+        }
+
+        const primaryLabel = state.currency === 'Bs.' ? 'Bs.' : '$';
+        const altLabel = state.currency === 'Bs.' ? '$' : 'Bs';
+
+        const buttons = els.entryModePills.querySelectorAll('.entry-mode-btn');
+        buttons.forEach((btn) => {
+          const mode = btn.dataset.entryMode;
+          if (mode === 'primary') btn.textContent = primaryLabel;
+          if (mode === 'bcv') btn.textContent = `${altLabel} · BCV`;
+          if (mode === 'usdt') btn.textContent = `${altLabel} · USDT`;
+          btn.classList.toggle('active', mode === entryMode);
+        });
+
+        if (entryMode === 'primary') {
+          els.currencyPrefix.textContent = state.currency;
+        } else {
+          els.currencyPrefix.textContent = state.currency === '$' ? 'Bs.' : '$';
+        }
+        updateConversionPreview();
+      }
+
+      function computeFormConversion(rawVal) {
+        if (entryMode === 'primary') {
+          return { finalAmount: rawVal, meta: null, error: null };
+        }
+        const r = state.rates || DEFAULT_RATES;
+        const rate = entryMode === 'usdt' ? r.usdt : r.bcv;
+        const rateLabel = entryMode === 'usdt' ? 'USDT' : 'BCV';
+        if (!rate || rate <= 0) {
+          return {
+            finalAmount: NaN,
+            meta: null,
+            error: `Aún no hay tasa ${rateLabel} disponible. Actualízala o edítala arriba.`
+          };
+        }
+        if (state.currency === '$') {
+          const converted = Math.round((rawVal / rate) * 100) / 100;
+          return {
+            finalAmount: converted,
+            meta: {
+              originalAmount: rawVal,
+              originalCurrency: 'Bs.',
+              rateType: entryMode,
+              rateValue: rate
+            },
+            error: null
+          };
+        }
+        if (state.currency === 'Bs.') {
+          const converted = Math.round((rawVal * rate) * 100) / 100;
+          return {
+            finalAmount: converted,
+            meta: {
+              originalAmount: rawVal,
+              originalCurrency: '$',
+              rateType: entryMode,
+              rateValue: rate
+            },
+            error: null
+          };
+        }
+        return { finalAmount: rawVal, meta: null, error: null };
+      }
+
+      function updateConversionPreview() {
+        if (entryMode === 'primary') {
+          els.conversionPreview.classList.remove('visible');
+          els.conversionPreview.textContent = '';
+          return;
+        }
+        const rawVal = parseAmount(els.amountInput.value);
+        const r = state.rates || DEFAULT_RATES;
+        const rate = entryMode === 'usdt' ? r.usdt : r.bcv;
+        const rateLabel = entryMode === 'usdt' ? 'USDT Binance' : 'BCV';
+
+        if (!rate || rate <= 0) {
+          els.conversionPreview.textContent = `Sin tasa ${rateLabel} — presiona Actualizar o Editar arriba`;
+          els.conversionPreview.classList.add('visible');
+          return;
+        }
+        if (!rawVal || rawVal <= 0) {
+          els.conversionPreview.textContent = `Conversión automática a tasa ${rateLabel} (${formatRateNum(rate)})`;
+          els.conversionPreview.classList.add('visible');
+          return;
+        }
+        const conv = computeFormConversion(rawVal);
+        els.conversionPreview.textContent = `Se guardará como ${formatMoney(conv.finalAmount)} · tasa ${rateLabel} ${formatRateNum(rate)}`;
+        els.conversionPreview.classList.add('visible');
+      }
+
       function resetForm() {
         editingTxId = null;
+        entryMode = 'primary';
         els.amountInput.value = '';
         els.conceptInput.value = '';
         els.dateInput.value = defaultDateForCurrentView();
         els.formError.classList.remove('visible');
+        renderEntryModeControls();
         updateSubmitLabel();
       }
 
@@ -2045,8 +2841,10 @@
         const tx = state.transactions.find((t) => t.id === id);
         if (!tx) return;
         editingTxId = tx.id;
+        entryMode = 'primary';
         selectedCategoryId = tx.categoryId;
         setFormType(tx.type);
+        renderEntryModeControls();
         els.amountInput.value = String(tx.amount);
         els.conceptInput.value = tx.concept;
         els.dateInput.value = tx.date;
@@ -2060,14 +2858,22 @@
 
       function handleFormSubmit(e) {
         e.preventDefault();
-        const amount = parseAmount(els.amountInput.value);
-        if (!amount || amount <= 0) {
+        const rawAmount = parseAmount(els.amountInput.value);
+        if (!rawAmount || rawAmount <= 0) {
           els.formError.textContent = 'Ingresa un monto válido mayor que cero.';
           els.formError.classList.add('visible');
           els.amountInput.focus();
           return;
         }
 
+        const conv = computeFormConversion(rawAmount);
+        if (conv.error || !conv.finalAmount || conv.finalAmount <= 0) {
+          els.formError.textContent = conv.error || 'No se pudo convertir el monto.';
+          els.formError.classList.add('visible');
+          return;
+        }
+
+        const amount = conv.finalAmount;
         const dateVal = els.dateInput.value || todayKey();
         const cat = getCategoryById(selectedCategoryId);
         const concept = els.conceptInput.value.trim() || cat.name;
@@ -2083,7 +2889,8 @@
               concept,
               categoryId: selectedCategoryId,
               date: dateVal,
-              method
+              method,
+              ...(conv.meta ? { conversion: conv.meta } : {})
             };
           }
           showToast('Movimiento actualizado');
@@ -2096,6 +2903,7 @@
             categoryId: selectedCategoryId,
             date: dateVal,
             method,
+            conversion: conv.meta || null,
             createdAt: Date.now()
           });
           showToast(activeFormType === 'expense' ? 'Gasto guardado' : 'Ingreso guardado');
@@ -2145,6 +2953,10 @@
         els.kpiIncomeVal.textContent = formatMoney(totalInc);
         els.kpiBalanceVal.textContent = formatMoney(balance, balance > 0);
         els.kpiBalanceVal.className = 'kpi-value tabular ' + (balance > 0 ? 'is-income' : balance < 0 ? 'is-expense' : '');
+
+        els.kpiExpenseEquiv.textContent = totalExp > 0 ? formatEquivalent(totalExp) : '';
+        els.kpiIncomeEquiv.textContent = totalInc > 0 ? formatEquivalent(totalInc) : '';
+        els.kpiBalanceEquiv.textContent = balance !== 0 ? formatEquivalent(balance) : '';
 
         // Compare expenses with previous month
         const prevDate = new Date(viewYear, viewMonth - 1, 1);
@@ -2455,6 +3267,14 @@
         const cat = getCategoryById(tx.categoryId);
         const initial = (cat.name || 'G').charAt(0).toUpperCase();
         const signAmount = tx.type === 'income' ? `+${formatMoney(tx.amount)}` : `-${formatMoney(tx.amount)}`;
+        let rateTag = '';
+        if (tx.conversion && tx.conversion.originalAmount) {
+          const origStr = tx.conversion.originalCurrency === 'Bs.'
+            ? formatVes(tx.conversion.originalAmount)
+            : formatUsd(tx.conversion.originalAmount);
+          const rateName = tx.conversion.rateType === 'usdt' ? 'USDT' : 'BCV';
+          rateTag = `<span class="tx-rate-tag tabular">${escapeHtml(origStr)} · ${rateName}</span>`;
+        }
         return `
           <div class="tx-item" data-tx-id="${escapeHtml(tx.id)}">
             <div class="tx-badge" style="background:${escapeHtml(cat.color)};" aria-hidden="true">${escapeHtml(initial)}</div>
@@ -2464,6 +3284,7 @@
                 <span>${escapeHtml(cat.name)}</span>
                 <span class="tx-dot-sep">•</span>
                 <span>${escapeHtml(tx.method || 'Efectivo')}</span>
+                ${rateTag}
               </div>
             </div>
             <div class="tx-amount ${tx.type} tabular">${signAmount}</div>
@@ -2497,10 +3318,11 @@
       // Main render orchestrator
       function renderAll() {
         els.monthLabel.textContent = `${MONTH_NAMES[viewMonth]} ${viewYear}`;
-        els.currencyPrefix.textContent = state.currency;
         els.currencySelect.value = state.currency;
         els.budgetInput.value = state.monthlyBudget > 0 ? String(state.monthlyBudget) : '';
 
+        renderRatesBar();
+        renderEntryModeControls();
         renderCategoryPills();
         renderFilterCategoryOptions();
         renderCustomCategoriesList();
@@ -2516,6 +3338,9 @@
       function openSettings(focusId) {
         els.currencySelect.value = state.currency;
         els.budgetInput.value = state.monthlyBudget > 0 ? String(state.monthlyBudget) : '';
+        const r = state.rates || DEFAULT_RATES;
+        els.manualBcvInput.value = r.bcv > 0 ? String(r.bcv) : '';
+        els.manualUsdtInput.value = r.usdt > 0 ? String(r.usdt) : '';
         renderCustomCategoriesList();
         els.settingsModal.classList.add('open');
         if (focusId && $(focusId)) {
@@ -2556,14 +3381,19 @@
           showToast('No hay movimientos para exportar');
           return;
         }
-        const headers = ['Fecha', 'Tipo', 'Concepto', 'Categoría', 'Método', 'Monto', 'Moneda'];
+        const headers = ['Fecha', 'Tipo', 'Concepto', 'Categoría', 'Método', 'Monto', 'Moneda', 'Referencia cambio'];
         const rows = [...state.transactions]
           .sort((a, b) => b.date.localeCompare(a.date))
           .map((tx) => {
             const cat = getCategoryById(tx.categoryId).name;
             const typeLabel = tx.type === 'income' ? 'Ingreso' : 'Gasto';
             const signed = tx.type === 'income' ? tx.amount : -tx.amount;
-            return [tx.date, typeLabel, tx.concept, cat, tx.method || 'Efectivo', signed.toFixed(2), state.currency]
+            let convNote = '';
+            if (tx.conversion && tx.conversion.originalAmount) {
+              const rateName = tx.conversion.rateType === 'usdt' ? 'USDT Binance' : 'BCV';
+              convNote = `${tx.conversion.originalCurrency} ${tx.conversion.originalAmount.toFixed(2)} @ ${rateName} ${tx.conversion.rateValue}`;
+            }
+            return [tx.date, typeLabel, tx.concept, cat, tx.method || 'Efectivo', signed.toFixed(2), state.currency, convNote]
               .map((cell) => `"${String(cell).replace(/"/g, '""')}"`)
               .join(',');
           });
@@ -2592,6 +3422,9 @@
               state.customCategories = Array.isArray(incoming.customCategories) ? incoming.customCategories : [];
               if (incoming.currency) state.currency = incoming.currency;
               if (typeof incoming.monthlyBudget === 'number') state.monthlyBudget = incoming.monthlyBudget;
+              if (incoming.rates && typeof incoming.rates === 'object') {
+                state.rates = { ...DEFAULT_RATES, ...incoming.rates };
+              }
             } else {
               const existingIds = new Set(state.transactions.map((t) => t.id));
               incoming.transactions.forEach((t) => {
@@ -2680,6 +3513,51 @@
         if (e.target === els.settingsModal) closeSettings();
       });
 
+      // Exchange Rate Bar & Converter Listeners
+      els.rateBcvTile.addEventListener('click', () => {
+        state.rates.activeRef = 'bcv';
+        saveState();
+        renderAll();
+        showToast('Referencia activa: Dólar BCV');
+      });
+
+      els.rateUsdtTile.addEventListener('click', () => {
+        state.rates.activeRef = 'usdt';
+        saveState();
+        renderAll();
+        showToast('Referencia activa: USDT Binance');
+      });
+
+      els.refreshRatesBtn.addEventListener('click', () => fetchLiveRates(true));
+      els.editRatesBtn.addEventListener('click', () => openSettings('manual-bcv-input'));
+
+      els.toggleConverterBtn.addEventListener('click', () => {
+        const isOpen = els.converterPanel.classList.toggle('open');
+        els.toggleConverterBtn.classList.toggle('active', isOpen);
+        els.toggleConverterBtn.setAttribute('aria-expanded', String(isOpen));
+        if (isOpen) els.convAmountInput.focus();
+      });
+
+      els.convDirBtn.addEventListener('click', () => {
+        convDirection = convDirection === 'usd-to-bs' ? 'bs-to-usd' : 'usd-to-bs';
+        renderConverter();
+        els.convAmountInput.focus();
+      });
+
+      els.convAmountInput.addEventListener('input', renderConverter);
+      els.convUseBcvBtn.addEventListener('click', () => useConverterInForm('bcv'));
+      els.convUseUsdtBtn.addEventListener('click', () => useConverterInForm('usdt'));
+
+      els.entryModePills.addEventListener('click', (e) => {
+        const btn = e.target.closest('.entry-mode-btn');
+        if (!btn) return;
+        entryMode = btn.dataset.entryMode || 'primary';
+        renderEntryModeControls();
+        els.amountInput.focus();
+      });
+
+      els.amountInput.addEventListener('input', updateConversionPreview);
+
       els.editBudgetBtn.addEventListener('click', () => openSettings('budget-input'));
       els.quickAddCatBtn.addEventListener('click', () => openSettings('new-cat-name'));
 
@@ -2694,6 +3572,7 @@
           const current = parseAmount(els.amountInput.value);
           const next = (Number.isFinite(current) && current > 0 ? current : 0) + add;
           els.amountInput.value = next.toFixed(2).replace(/\.00$/, '');
+          updateConversionPreview();
           els.amountInput.focus();
         });
       });
@@ -2794,11 +3673,42 @@
       // Settings actions
       els.savePrefsBtn.addEventListener('click', () => {
         state.currency = els.currencySelect.value || '$';
+        entryMode = 'primary';
         const parsedBudget = parseAmount(els.budgetInput.value);
         state.monthlyBudget = Number.isFinite(parsedBudget) && parsedBudget > 0 ? parsedBudget : 0;
         saveState();
         renderAll();
         showToast('Preferencias guardadas');
+      });
+
+      els.saveManualRatesBtn.addEventListener('click', () => {
+        const bcv = parseAmount(els.manualBcvInput.value);
+        const usdt = parseAmount(els.manualUsdtInput.value);
+        if ((!bcv || bcv <= 0) && (!usdt || usdt <= 0)) {
+          showToast('Ingresa al menos una tasa válida mayor que cero');
+          return;
+        }
+        if (bcv > 0) {
+          state.rates.bcv = bcv;
+          state.rates.bcvEur = 0;
+          state.rates.bcvSource = 'Manual';
+        }
+        if (usdt > 0) {
+          state.rates.usdt = usdt;
+          state.rates.usdtBuy = 0;
+          state.rates.usdtSell = 0;
+          state.rates.usdtSource = 'Manual';
+        }
+        state.rates.manual = true;
+        saveState();
+        renderAll();
+        closeSettings();
+        showToast('Tasas manuales guardadas');
+      });
+
+      els.syncLiveRatesBtn.addEventListener('click', () => {
+        closeSettings();
+        fetchLiveRates(true);
       });
 
       els.addCatBtn.addEventListener('click', () => {
@@ -2884,6 +3794,12 @@
       els.dateInput.value = todayKey();
       setFormType('expense');
       renderAll();
+
+      // Auto-fetch live BCV & USDT Binance rates if missing or older than 15 min (unless manual)
+      const rateAgeMs = Date.now() - (state.rates.lastFetchedAt || 0);
+      if (!state.rates.manual && (state.rates.bcv <= 0 || state.rates.usdt <= 0 || rateAgeMs > 15 * 60 * 1000)) {
+        fetchLiveRates(false);
+      }
     })();
   </script>
 </body>

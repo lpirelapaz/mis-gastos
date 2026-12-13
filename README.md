@@ -26,6 +26,8 @@ Como es un solo archivo `index.html`, puedes copiarlo a cualquier carpeta sincro
 
 ## Funciones incluidas
 
+- **Tasas BCV y USDT Binance en tiempo real:** consulta automática (sin API key ni servidor propio) con cálculo de **brecha cambiaria**, caché local para uso sin conexión y edición manual opcional.
+- **Conversor rápido y entrada en Bs. o USD:** convierte al instante entre `$` y `Bs.` usando tasa BCV o USDT Binance, o escribe directamente un gasto en bolívares (`Bs · BCV` / `Bs · USDT`) para guardarlo convertido en dólares con su referencia histórica.
 - **Registro rápido de gastos e ingresos** con botones de suma rápida (`+5`, `+10`, `+20`, `+50`, `+100`) y atajo de teclado `N`.
 - **Presupuesto mensual** con barra de progreso, cálculo de disponible diario y alertas visuales al superar el 80% y 100%.
 - **Gráficos integrados:** distribución por categoría (dona interactiva que filtra al hacer clic) y ritmo de gasto diario del mes.
